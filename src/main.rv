@@ -75,7 +75,7 @@ fun main() {
                 }
             }
             case Mouse(m) { t.write("${describe_mouse(m)}\r\n") }
-            case Paste(s) { t.write("paste (${s.length()} bytes)\r\n") }
+            case Paste(s) { t.write("paste (${s.byte_len()} bytes)\r\n") }
             case Idle {}
             case Closed {
                 running = false

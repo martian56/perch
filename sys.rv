@@ -55,7 +55,7 @@ fun term_flush() {
 }
 
 // The byte value as a one-byte string. Concatenating these rebuilds any
-// UTF-8 sequence, since Raven strings are byte oriented.
+// UTF-8 sequence, since Raven strings store UTF-8 bytes.
 fun byte_str(b: int) -> str {
     // The shim buffer is static; from_cstr copies it, so no free here.
     return from_cstr(rp_byte_str(b))
